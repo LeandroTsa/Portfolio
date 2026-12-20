@@ -45,7 +45,7 @@
 </nav>
 
 	<div class="titulo">
-	<h2 class="m-5">Valentin Testa</h2>
+	<h2 class="m-5 home">Valentin Testa</h2>
 </div>
 
 <main>
@@ -64,15 +64,15 @@
 <div class="tecnologias">
 
 <div class="row">
-	<div class="col shadow-xl shadow-opacity-50 shadow-primary p-3 bg-body rounded">
+	<div class="col shadow-xl shadow-opacity-50 shadow-primary p-3 bg-body rounded hover-lift text-decoration-none">
 	<img src="./images/html-5.png" class="avatar avatar-xl" alt="HTML">html
 	</div>
 
-	<div class="col shadow-xl shadow-opacity-50 shadow-primary p-3 bg-body rounded">
+	<div class="col shadow-xl shadow-opacity-50 shadow-primary p-3 bg-body rounded hover-lift text-decoration-none">
 		<img src="./images/css-3.png" class="avatar avatar-xl" alt="CSS">css
 	</div>
 
-	<div class="col shadow-xl shadow-opacity-50 shadow-primary p-3 bg-body rounded">
+	<div class="col shadow-xl shadow-opacity-50 shadow-primary p-3 bg-body rounded hover-lift text-decoration-none">
 		<img src="./images/bootstrap.png" class="avatar avatar-xl" alt="bootstrap">bootstrap
 	</div>
 
@@ -81,39 +81,51 @@
 
 <div class="row">
 	
-<div class="col shadow-xl shadow-opacity-50 shadow-primary p-3 bg-body rounded">
+<div class="col shadow-xl shadow-opacity-50 shadow-primary p-3 bg-body rounded hover-lift text-decoration-none">
 	<img src="./images/sql-server.png" class="avatar avatar-xl" alt="sql">sql
 </div>
-<div class="col shadow-xl shadow-opacity-50 shadow-primary p-3 bg-body rounded">
+<div class="col shadow-xl shadow-opacity-50 shadow-primary p-3 bg-body rounded hover-lift text-decoration-none">
 		<img src="./images/docker.png" class="avatar avatar-xl" alt="docker">docker
 	</div>
 
-<div class="col shadow-xl shadow-opacity-50 shadow-primary p-3 bg-body rounded">
+<div class="col shadow-xl shadow-opacity-50 shadow-primary p-3 bg-body rounded hover-lift text-decoration-none">
 		<img src="./images/github.png" class="avatar avatar-xl" alt="github">github
 	</div>
 </div>
 <br>
 <div class="row">
 	
-	<div class="col shadow-xl shadow-opacity-50 shadow-primary p-3 bg-body rounded">
+	<div class="col shadow-xl shadow-opacity-50 shadow-primary p-3 bg-body rounded hover-lift text-decoration-none">
 		<img src="./images/new-php-logo.png" class="avatar avatar-xl" alt="php">php</div>
-	<div class="col shadow-xl shadow-opacity-50 shadow-primary p-3 bg-body rounded">
+	<div class="col shadow-xl shadow-opacity-50 shadow-primary p-3 bg-body rounded hover-lift text-decoration-none">
 		<img src="./images/c-.png" class="avatar avatar-xl" alt="c++">c++</div>
-	<div class="col shadow-xl shadow-opacity-50 shadow-primary p-3 bg-body rounded">
+	<div class="col shadow-xl shadow-opacity-50 shadow-primary p-3 bg-body rounded hover-lift text-decoration-none">
 		<img src="./images/c-sharp.png" class="avatar avatar-xl" alt="csharp">c#</div>
 </div>
+</div>
 
+<div class="barraidiomas">
+	<h3>Idiomas</h3>
+español:
+<div class="progress" role="progressbar" aria-label="Success example" aria-valuenow="25" aria-valuemin="0" aria-valuemax="100">
+  <div class="progress-bar bg-success" style="width: 100%"></div>
+</div> Italiano: 
+<div class="progress" role="progressbar" aria-label="Warning example" aria-valuenow="50" aria-valuemin="0" aria-valuemax="100">
+  <div class="progress-bar bg-warning" style="width: 10%"></div>
+</div>Ingles: 
+<div class="progress" role="progressbar" aria-label="Info example" aria-valuenow="75" aria-valuemin="0" aria-valuemax="100">
+  <div class="progress-bar bg-info" style="width: 50%"></div>
+</div>
 
 </div>
 
 </main>
 
 <footer class ="d-flex space-x-4 theme-inverse theme-subtle m-5 p-8"> 
-	Contacto
 
-<div>Logo</div>
-<div>Correo</div>
-<div>GitHub</div>
+<div> <a href=".home"> <img src="./images/terminal-prompt.png" class="avatar avatar-l"> </a> </div>
+<div> <a href="mailto:leandrotesta76@outlook.es"> Contactame </a> </div>
+<div> <a href="https://github.com/LeandroTsa"> Mi GitHub </a> </div>
 
 </footer>
 
